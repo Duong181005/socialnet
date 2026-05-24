@@ -1,0 +1,10 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f0f2f5; margin: 0; color: #1c1e21; }
+.container { max-width: 800px; margin: 20px auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+nav { background: #242526; padding: 12px 0; text-align: center; margin-bottom: 20px; }
+nav a { color: #b0b3b8; text-decoration: none; margin: 0 15px; font-weight: 600; transition: 0.3s; }
+nav a:hover { color: white; }
+h1, h2 { color: #1877f2; }
+.btn { background-color: #1877f2; color: white; border: none; padding: 10px 20px; border-radius: 6px; cursor: pointer; font-size: 16px; text-decoration: none; display: inline-block; }
+.btn:hover { background-color: #166fe5; }
+input, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ddd; border-radius: 6px; box-sizing: border-box; font-size: 16px; }
+.user-card { border: 1px solid #ddd; padding: 15px; margin-bottom: 10px; border-radius: 8px; display: flex; justify-content: space-between; align-items: center; background: #fff; }
